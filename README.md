@@ -23,8 +23,7 @@ Portfolio, case studies, and technical writing: **[lucasgrf.vercel.app](https://
 | **[LIFTR](https://github.com/Lucasgrf/LIFTR)** | Offline-first workout OS (3-tab mobile UX) paired with Deno Edge Functions, grounded Gemini AI workout generation, and LLM evals | Flutter, Dart, Riverpod, Deno, Supabase, Gemini AI | [Web Demo](https://liftr-demo.vercel.app/) · [Case Study](https://lucasgrf.vercel.app/projects/liftr) |
 | **[cactinho](https://github.com/Lucasgrf/cactinho)** | Ultra-fast expense capture app (`<10s` flow), archived as an open engineering & product post-mortem | Java, Spring Boot 3, TypeScript, React, PostgreSQL, Docker | [Case Study](https://lucasgrf.vercel.app/projects/cactinho) |
 | **[flutter-offline-queue](https://github.com/Lucasgrf/flutter-offline-queue)** | Storage-agnostic FIFO offline mutation queue with exponential backoff + jitter and sync lock safety | Dart, Flutter, Clean Architecture, Unit Tests | [pub.dev](https://pub.dev/packages/resilient_offline_queue) · [Case Study](https://lucasgrf.vercel.app/projects/flutter-offline-queue) |
-| **[loans-app](https://github.com/Lucasgrf/loans-app)** | Layered banking loan lifecycle module with connection pooling, checkstyle, CI, and architecture docs | Java 17, JPA/Hibernate 6, MySQL, HikariCP, JavaFX, JUnit 5 | — |
-| **[ForumHub](https://github.com/Lucasgrf/ForumHub)** | Stateless REST API with DDD layering, Flyway migrations, and role-scoped authorization | Java 21, Spring Boot 3, Spring Security, JWT, Flyway | [Case Study](https://lucasgrf.vercel.app/projects/forumhub-api) |
+| **[minhavez](https://github.com/Lucasgrf/minhavez)** | Public exam appointment queue tracker powered by structured LLM extraction, CI evals, and Next.js SSR/ISR *(in progress)* | Python, FastAPI, Pydantic, Celery, PostgreSQL, Next.js, Langfuse | [Repository](https://github.com/Lucasgrf/minhavez) |
 
 ---
 
@@ -34,6 +33,7 @@ Some of my strongest work lives in private/commercial repositories; architecture
 
 - **[Bússola da Gestão (Mobile Platform)](https://play.google.com/store/apps/details?id=com.bussoladagestao.app)** ([Case Study](https://lucasgrf.vercel.app/projects/bussola-da-gestao)): Unified React Native (Expo) + TypeScript app shipped to Google Play (`v1.0.2`), featuring OAuth2 PKCE authentication with transparent token refresh, biometric unlock, custom design system, and ADRs documenting the Flutter-to-React Native migration.
 - **[Argo (`construction-ops`)](https://lucasgrf.vercel.app/projects/argo):** Offline-first PWA for civil construction warehouse operations built for harsh field usage (Next.js, TypeScript, Supabase, Tailwind CSS).
+- **[Qatu MOC](https://github.com/heyIsaac/QatuMOC):** Collaborative full-stack marketplace built with a multidisciplinary team (devs & designers) following full SDLC, DevOps/CI pipelines, isolated Docker networks, and Agile practices (Next.js, Node.js, MongoDB, Firebase Auth, Vitest).
 - **[Flux AI](https://lucasgrf.vercel.app/projects/flux-ai):** Multi-tenant SaaS platform for WhatsApp AI customer support with RAG, Redis/BullMQ queues, Mercado Pago subscription billing, and Sentry observability (Node.js 22, TypeScript, Fastify, Supabase `pgvector`, React).
 
 ---
